@@ -4,6 +4,7 @@ int main()
 int marks[100], n, i, total = 0;
 float average;
 
+
 printf("Enter the number of students: ");
 scanf("%d", &n);
 if (n < 1 || n > 100)
